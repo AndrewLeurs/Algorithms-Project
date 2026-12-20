@@ -1,5 +1,7 @@
 # Algorithms Project
 ---
+Contributions to this project are outlined within the projects code (primary entry point of program) 
+---
 ## Environment and System Specifications
 * **Programming Language:** MATLAB R2025b & R2026b
 * **Required Libraries/ToolBoxes:** None Base MATLAB functionality was used; no additional tools required
